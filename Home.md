@@ -125,11 +125,12 @@ Issue#1234
 
 ## 브랜칭
 모든 기능 개발은 develop 브랜치에서 분기합니다.
+
 ❌**main에는 절대 직접 push 하지 않습니다.**❌
 브랜치명은 아래 규칙을 따릅니다.
-wfeat/{issue번호}
-=>
-Issue #1 로그인 기능 구현
+
+wfeat/{issue번호} => Issue #1 로그인 기능 구현
+
 → Branch: feat/1
 
 
