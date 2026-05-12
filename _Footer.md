@@ -1,6 +1,6 @@
 ## AiDeep
 
-<img width="1920" height="600" alt="main" src="https://github.com/user-attachments/assets/72244223-d592-4c62-97c6-0979523786a3" />
+<img width="1080" height="600" alt="main" src="https://github.com/user-attachments/assets/72244223-d592-4c62-97c6-0979523786a3" />
 
 
 ## Teams 
